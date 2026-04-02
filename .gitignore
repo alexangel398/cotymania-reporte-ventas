@@ -1,0 +1,6 @@
+.env
+*.xlsx
+env_eda/
+desktop.ini
+__pycache__/
+.ipynb_checkpoints/
